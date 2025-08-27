@@ -49,5 +49,6 @@
 11. From there, click the "Choose File" button and select the PDF you just saved. You should see the file name appear next to the button. Then click the orange "Create Booklet" button, this will prompt you to download the booklet PDF, which you should save to your computer:
 
    ![Create Booklet](images/printableBooklet/11-createBooklet.png)
+*This create booklet tool will rearrange the pages in the PDF so that when printed double-sided and folded in half, the pages will be in the correct order. When you look at the resulting pdf, it should look all out of order, but there is a method to the madness.*
 
 12. You can now open the booklet PDF in your preferred PDF viewer and print it. Make sure to select double-sided printing and flip on the short edge in your printer settings to ensure the pages are oriented correctly.
